@@ -1,0 +1,7 @@
+bauen.mjs
+wrangler.jsonc
+.assetsignore
+node_modules
+.wrangler
+src
+deploy.sh
